@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="liyouluo — Data Science undergraduate at XJTLU, exploring robot learning, navigation and sim-to-real deployment. Research experience and CSI205TC study notes.">
+  <title>liyouluo · Robotics &amp; Computing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top">liyouluo<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#background">Background</a>
+      <a href="#coursework">CSI205TC</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero" id="about" aria-labelledby="title">
+      <div>
+        <p class="byline">Data science · Robotics · Embodied AI</p>
+        <h1 id="title">liyouluo</h1>
+        <p class="intro">I’m Liyou Luo, a Data Science and Big Data Technology undergraduate at Xi’an Jiaotong-Liverpool University. I’m interested in how robots learn to move, understand their surroundings and act in the physical world.</p>
+        <p class="hero-detail">My research experience spans deploying learned locomotion policies, robot navigation and sim-to-real velocity calibration on Unitree G1 and Go2 platforms.</p>
+        <div class="links">
+          <a class="button" href="#research">Explore my research <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/Liyou2472276">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="location">XJTLU · Suzhou, China</p>
+      </div>
+      <aside class="focus" aria-labelledby="focus-title">
+        <p class="byline">Research focus</p>
+        <h2 id="focus-title">From simulation<br>to real-world robots.</h2>
+        <ul class="focus-list">
+          <li><span aria-hidden="true">01</span> Humanoid robotics &amp; reinforcement learning</li>
+          <li><span aria-hidden="true">02</span> Sim-to-real deployment &amp; calibration</li>
+          <li><span aria-hidden="true">03</span> Navigation &amp; embodied intelligence</li>
+        </ul>
+        <p class="focus-note">Learning from physical systems, one experiment at a time.</p>
+      </aside>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <div><p class="byline">01 / Selected research</p><h2 id="research-title">Learning meets the real world.</h2></div>
+        <p>Projects from my research assistant experience at East Lab, Eastern Institute of Technology, in summer 2026.</p>
+      </div>
+      <article class="project">
+        <div class="project-label"><span class="number">01</span><p class="byline">Unitree G1<br>Locomotion &amp; navigation</p></div>
+        <div>
+          <h3>Bringing learned locomotion onto a humanoid</h3>
+          <p>Deployed a team-trained locomotion policy on a physical Unitree G1, using HoloSoma as a reference framework. My work covered runtime configuration, policy inference, communication interfaces and safety debugging.</p>
+          <ul>
+            <li>Built a ROS 2 mapping, localization and motion-control pipeline, with point clouds, maps and robot poses visualized in RViz.</li>
+            <li>Connected navigation velocity commands to the learned controller; deployed and evaluated SLAM Toolbox, GMapping and FAST-LIO, and integrated AMCL-based localization into real-robot tests.</li>
+          </ul>
+          <p class="tools">ROS 2 / RViz / FAST-LIO / AMCL / HoloSoma</p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-label"><span class="number">02</span><p class="byline">Unitree Go2<br>Sim-to-real calibration</p></div>
+        <div>
+          <h3>CalibAgent: connecting commanded and actual motion</h3>
+          <p>Studied the gap between commanded velocity and actual body velocity when reinforcement-learning policies are transferred from simulation to a physical quadruped.</p>
+          <ul>
+            <li>Ran linear and angular velocity experiments, using independent localization to estimate actual motion and construct command–response data.</li>
+            <li>Contributed to velocity mapping, command compensation, uncertainty-aware sample selection and fail-safe stopping when localization or experiments behaved abnormally.</li>
+          </ul>
+          <p class="tools">Reinforcement learning / Localization / Real-robot experiments</p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-label"><span class="number">03</span><p class="byline">Unitree Go2<br>Outdoor navigation</p></div>
+        <div>
+          <h3>Understanding thermal limits in outdoor navigation</h3>
+          <p>Studied how ambient temperature, motion speed and task duration relate to joint-motor temperature, and designed a real-robot data collection and calibration protocol.</p>
+          <ul>
+            <li>Investigated thermal-risk prediction and navigation costs for sunlight, shade and covered areas.</li>
+            <li>Explored route and speed adjustments for safer long-duration navigation.</li>
+          </ul>
+          <p class="tools">Thermal research / Data collection / Navigation</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="section-heading">
+        <div><p class="byline">02 / Background</p><h2 id="background-title">Education &amp; experience.</h2></div>
+      </div>
+      <div class="background-grid">
+        <div class="education">
+          <p class="byline">Sep 2024 — Jun 2028 · Expected</p>
+          <h3>Xi’an Jiaotong-Liverpool University</h3>
+          <p>B.S. in Data Science and Big Data Technology<br>School of AI and Advanced Computing</p>
+          <p class="honor">University Scholarship · 2026</p>
+          <h4>Relevant coursework</h4>
+          <p>Reinforcement Learning, Deep Learning, Machine Learning, Computer Vision, Probability &amp; Statistics, Data Structures.</p>
+        </div>
+        <div class="experience">
+          <article>
+            <p class="byline">Jun — Sep 2026 · Ningbo, China</p>
+            <h3>Research Assistant</h3>
+            <p class="organization">East Lab · Eastern Institute of Technology</p>
+            <p>Advised by Prof. Wei Zhang. Worked on locomotion deployment, velocity calibration and navigation on physical robots, as outlined above.</p>
+          </article>
+          <article>
+            <p class="byline">Jun — Sep 2025 · Suzhou, China</p>
+            <h3>Undergraduate Research Assistant</h3>
+            <p class="organization">Computer Vision &amp; Machine Learning Group · XJTLU</p>
+            <p>Prepared computer-vision datasets through format conversion, train/test splitting and basic augmentation. Ran object-detection baselines and used Python and OpenCV to visualize predictions and inspect failure cases.</p>
+          </article>
+        </div>
+      </div>
+      <div class="skills" aria-labelledby="skills-title">
+        <h3 id="skills-title">Tools I work with</h3>
+        <dl>
+          <div><dt>Programming</dt><dd>Python, C++</dd></div>
+          <div><dt>Learning &amp; vision</dt><dd>PyTorch, NumPy, OpenCV</dd></div>
+          <div><dt>Robotics</dt><dd>ROS 2, RViz, FAST-LIO, AMCL, 2D SLAM, Unitree G1 &amp; Go2</dd></div>
+          <div><dt>Simulation</dt><dd>Isaac Sim, Habitat, MuJoCo</dd></div>
+          <div><dt>Development</dt><dd>Linux (Ubuntu), Git</dd></div>
+          <div><dt>Languages</dt><dd>Mandarin (native); English for academic reading and technical communication</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section coursework" id="coursework" aria-labelledby="coursework-title">
+      <div class="section-heading">
+        <div><p class="byline">03 / CSI205TC</p><h2 id="coursework-title">Networks behind the systems.</h2></div>
+        <p>Networking and Distributed Computing connects my interest in robot systems with the fundamentals of communication and shared computation.</p>
+      </div>
+      <div class="course-grid">
+        <div>
+          <h3>A personal webpage, and a network to investigate</h3>
+          <p>This site is the personal-webpage component of my CSI205TC coursework. It uses static HTML and CSS, with local assets and simple anchor navigation.</p>
+          <p>The network investigation will examine the domain and IP addresses, ping latency, route hops and the protocols observed in a Wireshark capture.</p>
+          <p class="status">Coursework in progress: network measurements pending.</p>
+        </div>
+        <figure class="plate">
+          <img src="packet-route.png" width="1188" height="651" loading="lazy"
+               alt="An illustrative packet path from a client through routers A and B to a server. Dashed links show other connections.">
+          <figcaption>A conceptual packet route. This diagram is an illustration, not a measured route to this website.</figcaption>
+        </figure>
+      </div>
+      <div class="entries">
+        <article>
+          <p class="byline">Application layer / DNS</p>
+          <h3>How a browser finds a site</h3>
+          <p>A browser can use a cached DNS answer or ask a resolver to obtain an IP address for a domain. Routers forward packets towards the destination; a route may change, and some hops may not respond to probes.</p>
+        </article>
+        <article>
+          <p class="byline">Transport layer / TCP &amp; UDP</p>
+          <h3>Delivery guarantees shape an application</h3>
+          <p>TCP provides an ordered, reliable byte stream, while UDP sends datagrams without guaranteeing delivery or order. The application must decide how to handle message boundaries, timing and missing data.</p>
+        </article>
+        <article>
+          <p class="byline">Distributed computing / MapReduce</p>
+          <h3>How workers share a count</h3>
+          <p>The Map stage emits a pair for each word occurrence. Grouping collects values for the same word, and Reduce adds them to produce a total. My standard-Python coursework implementation has been tested locally; it models these stages in one process.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="byline">04 / Contact</p><h2 id="contact-title">Let’s connect.</h2></div>
+      <div>
+        <p>I’m interested in robot learning, navigation and the systems that bring them together.</p>
+        <a class="contact-link" href="mailto:Liyou.Luo24@student.xjtlu.edu.cn">Liyou.Luo24@student.xjtlu.edu.cn</a>
+        <a class="text-link" href="https://github.com/Liyou2472276">Find me on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>liyouluo · Robotics &amp; Computing</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
